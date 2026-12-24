@@ -8,10 +8,10 @@ detective.webp|Marco|È un detective. Lavora [di] notte, [con] una lente e [senz
 alice.webp|Alice|È la fidanzata [di] Marco. Legge libri [sui] misteri [in] biblioteca.|Девушка Марко. Читает книги о тайнах в библиотеке.
 alessio.webp|Alessio|Ladro [di] quadri e [di] cuori. Entra [dalla] finestra.|Вор картин и сердец. Входит через окно.
 laura.webp|Laura|Vive [in] una villa [vicino a] Firenze. Non ha paura [dei] ladri.|Живёт на вилле недалеко от Флоренции. Не боится воров.
-neve-firenze.webp|Carlotta|Guida [d’]arte. Parla [di] Botticelli [a] tutti, anche [ai] gatti.|Гид по искусству. Рассказывает о Боттичелли всем, даже кошкам.
+carlotta.webp|Carlotta|Guida [d’]arte. Parla [di] Botticelli [a] tutti, anche [ai] gatti.|Гид по искусству. Рассказывает о Боттичелли всем, даже кошкам.
 volpe.webp|La donna in rosa|Cammina [per] la città [con] una volpe. [Dal] suo sorriso nascono i quadri.|Ходит по городу с лисой. Из её улыбки рождаются картины.
 artista.webp|Il ritratto dell’artista|L’artista è innamorato [della] donna in rosa. Lei gli fa il ritratto.|Художник влюблён в женщину в розовом. Она пишет его портрет.
-rosa-viso.webp|Rosa|Amica [di] Alice. Ama la sua casa, i fiori e i colori chiari.|Подруга Аличе. Любит свой дом, цветы и светлые тона.
+rosa.webp|Rosa|Amica [di] Alice. Ama la sua casa, i fiori e i colori chiari.|Подруга Аличе. Любит свой дом, цветы и светлые тона.
 capricciosa.webp|La Capricciosa|Torna sempre [dai] negozi [con] dieci borse.|Всегда возвращается из магазинов с десятью сумками.
 fabio.webp|Fabio|Portiere [a] Napoli. Vive [per] il calcio.|Вратарь в Неаполе. Живёт ради футбола.
 `);
